@@ -8,5 +8,6 @@ public class Main {
         String b1 = new String();
         System.out.println(a == b);
         System.out.println(a1 == b1);
+        System.out.println("hello");
     }
 }
